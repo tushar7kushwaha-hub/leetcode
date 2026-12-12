@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/tushar7kushwaha-hub/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Easy/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
+| [0151-reverse-words-in-a-string](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Medium/0151-reverse-words-in-a-string/) | Medium |
 | [0205-isomorphic-strings](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Easy/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Easy/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Easy/0344-reverse-string/) | Easy |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/tushar7kushwaha-hub/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Medium/0142-linked-list-cycle-ii/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Medium/0151-reverse-words-in-a-string/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Medium/0287-find-the-duplicate-number/) | Medium |
 | [0344-reverse-string](https://github.com/tushar7kushwaha-hub/leetcode/tree/main/Java/Easy/0344-reverse-string/) | Easy |
