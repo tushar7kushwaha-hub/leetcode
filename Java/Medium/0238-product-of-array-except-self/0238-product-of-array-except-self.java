@@ -1,18 +1,16 @@
 class Solution {
     public int[] productExceptSelf(int[] nums) {
-        int n = nums.length;
-        int[] answer = new int[n];
-        int proP = 1;
-        int proS = 1;
-
-        for(int i=0; i<n; i++){
-            answer[i] = proP;
-            proP*=nums[i];
+        int[] prefix = new int[nums.length];
+        int pro = 1;
+        for(int i=0;i<nums.length;i++){
+            prefix[i] = pro;
+            pro*=nums[i];
         }
-        for(int i=n-1; i>=0; i--){
-            answer[i]*=proS;
-            proS*=nums[i];
+        int revPro =1;
+        for(int i=nums.length-1;i>=0;i--){
+            prefix[i]*=revPro;
+            revPro *= nums[i];
         }
-        return answer;
+        return prefix;
     }
 }
