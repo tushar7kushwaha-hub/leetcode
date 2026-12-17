@@ -6,8 +6,6 @@ class Solution {
         }else if(flowerbed.length==1 && n!=1){
             return false;
         }else if(flowerbed.length ==1 && n==1 && flowerbed[0]!=0)return false;
-
-        int count = 0;
         if(flowerbed[0] == 0 && flowerbed[1] == 0){
             flowerbed[0] = 1;
             n--;
