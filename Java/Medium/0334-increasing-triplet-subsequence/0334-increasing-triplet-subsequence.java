@@ -5,7 +5,7 @@ class Solution {
         int sec = Integer.MAX_VALUE;
         
         for(int i=0; i<nums.length;i++){
-            if(first>=nums[i]){
+            if(nums[i]<=first){
                 first = nums[i];
             }else if(nums[i]<=sec){
                 sec = nums[i];
