@@ -1,25 +1,22 @@
 class Solution {
     public int compress(char[] chars) {
-        StringBuilder sb = new StringBuilder();
-        for(int i = 0; i<chars.length; i++){
-            int count = 0;
-            int j = i;
+        int indx =0;
+        for(int i=0;i<chars.length;i++){
+            int j=i;
+            int count =0;
             while(j<chars.length && chars[i]==chars[j]){
                 count++;
                 j++;
             }
-            if(count==1){
-                sb.append(chars[i]);
-            }else if(count > 1){
-                sb.append(chars[i]);
-                sb.append(count);
+            chars[indx++] = chars[i];
+            if(count>1){
+                String s = String.valueOf(count);
+                for(char c : s.toCharArray()){
+                    chars[indx++] = c;
+                }
             }
-            i = j-1;
+            i=j-1;
         }
-        int idx = 0;
-        for(char ch : sb.toString().toCharArray()){
-            chars[idx++] = ch;
-        }
-        return idx;
+        return indx;
     }
 }
